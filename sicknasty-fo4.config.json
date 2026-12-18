@@ -1,13 +1,27 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "author": "kcissicknasty",
   "game": "Fallout4",
   "hardcoded_dat": "Fallout4.Hardcoded.dat",
   "dll": "XEditLib.dll",
   "read_only_default": true,
+  "esl_policy": {
+    "esl_flag_hex": "0x200",
+    "min_local_formid_hex": "0x800",
+    "max_local_formid_hex": "0xFFF"
+  },
+  "active_suite_focus": [
+    "Radhorses",
+    "FCOMiC",
+    "PALADIN",
+    "Cohesion"
+  ],
   "env_overrides": {
     "xedit_exe": "LIBNASTY_XEDIT",
     "fo4_root": "LIBNASTY_FO4_ROOT",
+    "mo2_root": "LIBNASTY_MO2_ROOT",
+    "outputs_root": "LIBNASTY_OUTPUTS_ROOT",
+    "script_library": "LIBNASTY_SCRIPT_LIBRARY",
     "duckdb_index": "LIBNASTY_DUCKDB"
   }
 }
