@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "author": "kcissicknasty",
+  "game": "Fallout4",
+  "hardcoded_dat": "Fallout4.Hardcoded.dat",
+  "dll": "XEditLib.dll",
+  "read_only_default": true,
+  "env_overrides": {
+    "xedit_exe": "LIBNASTY_XEDIT",
+    "fo4_root": "LIBNASTY_FO4_ROOT",
+    "duckdb_index": "LIBNASTY_DUCKDB"
+  }
+}
